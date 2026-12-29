@@ -127,7 +127,7 @@ only-fireproofing,no,,,
 fire-and-fireproofing,no,,,
 only-structure,no,,,
 cut-79,no,,,
-cut-79-80-81,yes,,,
+cut-79-80-81,yes,,east,7.8
 girder-lost-floor-13,no,,,
 girder-lost-six-floors,no,,,
 meridian-00,no,,,
