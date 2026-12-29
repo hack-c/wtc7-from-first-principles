@@ -84,7 +84,7 @@ It tests only fire and missing columns. Its limits aren't evidence for any other
 
 ## Sources
 
-- The building's geometry, member sizes and loads (`model/data/source_structure.json.gz`) are converted from the University of Alaska Fairbanks WTC 7 structural model, and corrected against NIST's documents.
+- The building's geometry, member sizes and loads (`model/data/source_structure.json.gz`) are converted from the [open data](https://ine.uaf.edu/projects/wtc7) of the University of Alaska Fairbanks WTC 7 study, and corrected against NIST's documents. That study was paid for by Architects & Engineers for 9/11 Truth and concluded that fire did not cause the collapse. We use its measurements of the building, not its analysis. The download page states no licence that we could find.
 - Fire positions and times: NIST NCSTAR 1-9, chapter 5.
 - One Meridian Plaza: USFA TR-049; Garlock and Quiel, 2007.
 - Floor fires: the Cardington tests (SCI and BRE reports); NIST Technical Note 2203 and related tests.
