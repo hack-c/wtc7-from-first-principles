@@ -1,0 +1,124 @@
+<div class="scrolly" id="A"><div class="pin" id="pinA"><div id="gw"><canvas id="gl" role="img" aria-label="Three-dimensional model of World Trade Center 7. It changes as you scroll."></canvas><div class="hud" id="hud"><b id="clk"></b><span id="sub"></span><div id="key"><i></i><span><span>Steel, 20 °C</span><span>800</span></span></div></div><div id="note" role="status">Loading the building…</div></div></div>
+<div class="steps">
+<div class="step hero"><div><h1>What would it take to bring down Building 7?</h1><p class="lead">We built a working copy of it in a computer, set it alight 127 different ways, and watched what happened.</p><p class="cap">Scroll to begin</p></div></div>
+<div class="step"><div><p>On September 11, 2001, two skyscrapers fell after planes struck them. A third fell that afternoon, and no plane had hit it.</p><p>World Trade Center 7 was 47 storeys of offices, a block north of the towers. Debris set it alight at 10:28 am. The water mains were cut, so the lower sprinklers were dry. It burned for almost seven hours and came down at 5:20 pm.</p></div></div>
+<div class="step"><div><p>This is an experiment, not an explanation. We start with the steel, the concrete and the fires people saw. Then we ask what physics does with them.</p><p>Take off the walls and this is the copy: 40,000 pieces of steel. Any of them can heat, stretch, sag, buckle or snap. Nothing in the model knows how the day ended.</p></div></div>
+</div></div>
+
+<div class="band"><h2>The building we built</h2>
+<div class="side"><div>
+<dl>
+<div><dt>Its bones</dt><dd>Every column, beam and girder is where the drawings put it, at the size they give.</dd></div>
+<div><dt>Its floors</dt><dd>Concrete that cracks, on a steel deck, with its own reinforcing mesh. It can hang like a hammock, and it can tear.</dd></div>
+<div><dt>Its joints</dt><dd>Beams rest on shelves and are held by bolts. They can slip, shear or walk off the edge.</dd></div>
+<div><dt>Its heat</dt><dd>The bottom of a beam gets hot before the top, so it bows. Steel weakens as it heats, along the curves engineers use for fire design.</dd></div>
+<div><dt>Its wounds</dt><dd>The corner torn open by falling debris is torn open here too, in most of the runs.</dd></div>
+</dl></div>
+<aside><h3>Where it’s weak</h3><ul>
+<li>Nobody measured the fires, the insulation’s condition or the strength of the joints on the day. Those are ranges, not facts.</li>
+<li>One joint is modelled bolt by bolt. The rest are simplified.</li>
+<li>With bare steel in extreme heat, it sags too much: up to 2.4 times what tests measured.</li>
+<li>Near the point of collapse, tiny changes flip the result.</li>
+<li>No outside engineer has reviewed it.</li></ul></aside></div></div>
+
+<div class="scrolly" id="C"><div class="pin" id="pinC"></div><div class="steps">
+<div class="step"><div><h2 style="font-size:36px">Then we set it on fire</h2><p>Six floors burned out of control: 7, 8 and 9, and 11, 12 and 13. Each fire heats the steel holding up the floor above it.</p><p>Everything higher up is cold, and very heavy.</p></div></div>
+<div class="step long"><div><h3>Keep scrolling to burn the afternoon</h3><p>The fire moves. An area flares for 25 minutes or so, then runs out of paper and furniture. The steel lags behind, still heating after the flames have gone.</p><p>By about 600 °C, steel has lost roughly half its strength. Long before that, it has grown longer and started to push.</p></div></div>
+<div class="step"><div><h3>Seven o’clock, and it stands</h3><p>Call this the middle day: our best guess for everything we aren’t sure of. Hundreds of ties between floor and beam have snapped. 83 girders have slipped on their shelves and 18 beams have pulled out of their columns.</p><p>No column has failed.</p></div></div>
+</div></div>
+
+<div class="full"><div class="band"><h2>Sixty-four afternoons</h2>
+<p class="lead">One fire proves little. We know roughly where it burned and when, but not how hot, or how well the steel was protected. So we ran 64 versions of the day, each with its own mix of heat, fireproofing, bolts, concrete and weight.</p>
+<div class="big"><b>0 of 64</b><span>brought the building down</span></div>
+<p>Each shape is Floor 13 seen from above, at the end of one of those days, from least damaged to most. Red is where the floor has sagged. The dark corner at lower left is the debris damage.</p>
+<div id="tiles"></div>
+<div class="ramp cap"><span>Level</span><i></i><span>Sagged 2 m or fallen</span></div>
+<p id="tt" class="cap" aria-live="polite"></p>
+<p>Not one column failed. What did most of the damage was heat reaching the steel: how well the fireproofing insulated, and how long each area burned. The strength of the bolts mattered much less.</p></div></div>
+
+<div class="band"><h2>So we made everything worse</h2>
+<p class="lead">Now imagine a nightmare version of that day. The flames are as hot as office fires get, and they linger. The fireproofing is thin and leaky. The concrete has half its strength, the bolts are weak, and the building is overloaded. Everything goes wrong at once.</p>
+<p>Between the middle day and the nightmare, picture a dial. At 0%, everything is our best guess. At 100%, everything is as bad as we could justify. Turn it and see what a number means.</p>
+<div class="dial"><div class="dtop"><output id="dp" for="dk">70%</output><p><small id="dw"></small><span id="dv" aria-live="polite"></span></p></div>
+<input id="dk" type="range" min="0" max="100" step="5" value="70" aria-label="Dial from the middle day to the nightmare day"><div class="dends cap"><span>The middle day</span><span>The nightmare day</span></div>
+<div id="db"></div></div>
+<h3 style="margin-top:64px">Every fire we ran, on that dial</h3>
+<div class="rel" style="margin-top:34px"><svg id="road" height="430" role="img" aria-label="Each run placed by how harsh its conditions were and how much of the fire floors sagged. The 64 random fires sit between minus 91 and plus 41 percent on the dial, mostly with little sagging. Runs from 40 to 60 percent on the dial all stand. From 65 percent some collapse, and the harsher the day the more of them do. All three runs at 85, 90 and 100 percent collapse."></svg><div id="tip"></div></div>
+<p><b>There are two edges.</b> Just before half way, floors begin to drop. With the dial at 45%, about two thirds of one floor’s area has gone by evening. At 50% it is three whole floors’ worth. Still, not one column buckles.</p>
+<p><b>From about 65%, the building itself is at risk.</b> So we burned that same day again and again, ten times at each step. All we changed was the building’s weight, by a tenth of a percent or less.</p>
+<div id="odds"></div>
+<p>A change too small to notice decides whether a 47-storey tower stands or falls. That’s what being on the edge means. But the edge has a slope: at 65% or 70% it usually survives, and from 75% it usually doesn’t.</p>
+<h3 style="margin-top:52px">Does it need all of it?</h3>
+<p>We tried a nightmare fire in a sound building, and our best-guess fire in a nightmare building.</p>
+<div id="need"></div><p class="cap">Bars show how much of the fire floors sagged by more than half a metre.</p><p><b>Yes, near enough.</b> Even the worst fire on the worst fireproofing leaves the building standing. To fall, it also has to be weaker and heavier than our best guess.</p></div>
+
+<div class="scrolly" id="B"><div class="pin" id="pinB"></div><div class="steps">
+<div class="step"><div><h2 style="font-size:36px">What losing looks like</h2><p>The dial is at 65%. The flames are fierce and each spot burns for 35 minutes. The concrete is a third weaker than it should be, the bolts a fifth weaker.</p></div></div>
+<div class="step long"><div><h3>Standing, but hollow</h3><p>By evening, almost five floors’ worth of concrete and steel has dropped. The building is cut open here so you can see in.</p><p>The columns are still up.</p></div></div>
+<div class="step"><div><h3>Nudge the dial to 70%</h3><p>Everything gets a touch worse: a few degrees hotter, a minute longer, another sliver of fireproofing gone. That’s all it takes for this one to fall.</p></div></div>
+<div class="step long"><div><h3>Hours of damage, then seconds</h3><p>Floors fall all afternoon. A column can carry the building only while floors hold it straight. Take away enough of them and it bows.</p><p>Then a few columns in the east give way. Their load jumps to their neighbours, and they can’t take it either.</p></div></div>
+<div class="step"><div><p>The roof above columns 80 and 81 sinks first. About eight seconds later, the north face follows.</p></div></div>
+</div></div>
+
+<div class="band"><h2>Next to the real one</h2>
+<p class="lead">We never told the model what the real collapse looked like. @NF@ of our runs brought the building down. They did it in two different ways, and one of them looks familiar.</p>
+<h3 style="margin-top:36px">Two ways to fall</h3>
+<div style="margin-top:14px"><svg id="lag" height="310" role="img" aria-label="Seconds between the first interior columns sinking and the north face following, for each collapse. Collapses that start in the east wait between 5.6 and 8.5 seconds, close to the real building's 7. The others mostly wait less."></svg></div>
+<p>In @NE@ of the @NF@, the first columns to go are 80 and 81, in the east. The roof sinks there first, close to where the real building’s east penthouse sank first. Then the failure runs west, hidden behind the walls. The north face follows 6 to 8 seconds later. In the videos it took about 7.</p>
+<p>The rest start in the middle or the west, and mostly go faster. The real one didn’t look like that.</p>
+<h3 style="margin-top:56px">The closest match, side by side</h3>
+<div class="two"><div><h3>How fast the north roofline fell</h3><svg id="fall" height="380" style="margin-top:14px" role="img" aria-label="Metres fallen by the north roofline. The real building, our run at 70 percent and our worst-case run all fall in similar curves."></svg></div>
+<div class="cmp"><h3>Alike</h3><ul><li><b>Where.</b> It starts in the east.</li><li><b>The wait.</b> The inside goes first. The north face follows about 8 seconds later, against about 7.</li><li><b>The speed.</b> At its fastest it falls at 93% of free fall for just over two seconds. The real one was measured at about 100%. Ours takes about a second longer to drop 50 m.</li></ul>
+<h3>Different</h3><ul><li><b>The tilt.</b> Ours leans east. When the middle of the roofline has dropped 30 m, the east end is about 18 m lower than the west. The real one came down almost level.</li><li><b>The other way.</b> More than half of our collapses don’t start in the east at all.</li></ul></div></div>
+<p>Our collapses came between 3:43 and 5:23 in the afternoon. The real one came at 5:20. Don’t read much into that: starting our clock at noon was our choice.</p></div>
+
+<div class="full"><div class="band"><h2>How realistic is that afternoon?</h2>
+<p class="lead">The building fell only when a lot had gone wrong at once. Some of that can be checked against what was measured.</p>
+<div id="real"></div>
+<p>The heat is believable. The rest is harder to accept. The fires would have to linger longer than the photographs suggest, and the fireproofing would have to be thinner, everywhere, than at any spot inspectors measured.</p>
+<p>For the joints, the concrete and how well the fireproofing insulated, nobody has measurements, so we can’t say.</p>
+<p><b>And it would all have to happen together.</b> If each of these varied on its own, evenly between our best and worst values, an afternoon this harsh would come up about once in 30,000. Real conditions can be linked, so don’t read that as the true odds. Read it as: not a normal bad day.</p></div></div>
+
+<div class="band"><h2>The girder in the official account</h2>
+<p class="lead">The official explanation starts at one joint on Floor 13, where a long girder rests on a steel shelf at column 79. Hot floor beams grow and push it sideways. If it slides off, the floor drops.</p>
+<p>We rebuilt that girder in 3,200 small steel plates and 39 separate bolts, then heated it three ways.</p>
+<div class="trio">
+<div><canvas id="j0" role="img" aria-label="Girder end at the official temperatures. It slides 89 millimetres sideways and stays on its shelf."></canvas><h3>At the official temperatures, it stays put</h3><output id="o0"></output><p>The beams do push it. It slides 89 mm and stops against a steel plate. It would need 159 mm to leave the shelf.</p></div>
+<div><canvas id="j1" role="img" aria-label="Girder end in a hotter fire. Its web folds and it slides off the shelf."></canvas><h3>Hotter, its end crumples</h3><output id="o1"></output><p>Past about 600 °C the upright sheet of steel in the middle folds like a carton. The girder sags, and is dragged lengthwise off the shelf.</p></div>
+<div><canvas id="j2" role="img" aria-label="Girder kept at 500 degrees while the floor beams beside it get much hotter. It rolls over and comes off the shelf."></canvas><h3>Or its neighbours pull it over</h3><output id="o2"></output><p>Hold the girder itself at 500 °C but let the beams beside it pass 800 °C, and they sag, twist it onto its side and take it down with them.</p></div>
+</div>
+<div class="ctl"><button id="jp">Play</button><input id="jk" type="range" min="0" max="43" value="33" aria-label="Fire time in all three tests"></div>
+<p class="cap">Real proportions, movement not exaggerated. Nearby beams and the floor slab are in the calculation but left out of the drawing.</p>
+<p>So the girder can fall, just not in the way the official account describes. And losing it isn’t enough. We cut it away on all six levels above the fires at once, during the middle fire, and the building stood.</p></div>
+
+<div class="scrolly" id="D"><div class="pin" id="pinD"></div><div class="steps">
+<div class="step"><div><h2 style="font-size:36px">Would the model let any building stand?</h2><p>We needed a test with a known answer. So we built a second tower: One Meridian Plaza, in Philadelphia, 38 storeys of steel.</p><p>In 1991 it burned for about 19 hours. Engineers feared it would collapse. It didn’t.</p></div></div>
+<div class="step long"><div><h3>Keep scrolling to burn it</h3><p>Same physics, different building. The fire starts on 22 and climbs, floor by floor, to 30.</p><p>Floors that have burned out cool and stiffen again while the next ones soften.</p></div></div>
+<div class="step"><div><h3>Nineteen hours, and it stands</h3><p>In this run the worst beam sags about 0.6 m. Firefighters reported floors that had moved by as much as three feet, about 0.9 m.</p></div></div>
+</div></div>
+
+<div class="full"><div class="band"><h2>Then we burned it 39 more times</h2>
+<p class="lead">Again, nobody measured the fire, so each run has its own mix of heat, fireproofing and strength.</p>
+<div><div><div class="big"><b>0 of 40</b><span>fires brought it down in our model</span></div><div id="omp" role="img" aria-label="Forty small towers, all standing. In six of them a small area of floor drops."></div>
+<p class="cap">Each tower is one simulated fire. In the six marked red, a small area of floor drops, which the reports don’t describe.</p></div>
+</div>
+<h3 style="margin-top:56px">Seven floors burned on purpose</h3>
+<p>Engineers have built full-size floors and burned them to see what happens. We burned the same seven and compared the sag.</p>
+<div style="margin-top:30px"><svg id="tests" height="400" role="img" aria-label="Model sag as a multiple of measured sag for seven fire tests. Protected floors run from 0.6 to 1.2 times the measurement. Bare steel tests run up to 2.4 times."></svg></div>
+<p>With fireproofed beams, like Building 7’s, the model lands between 37% too little sag and 15% too much. With bare steel in extreme heat it exaggerates.</p></div></div>
+
+<div class="band"><h2>What this tells us</h2>
+<div class="sure">
+<section><h3>Fire alone could do it</h3><p>In this model a fire can bring the whole building down, by dropping the floors that hold its columns straight. In @NE@ of those collapses, it starts where the real one did and takes about as long.</p></section>
+<section><h3>But only an extreme one</h3><p>The fire, the fireproofing and the structure all had to be far worse than our middle estimate, together. In 64 more ordinary fires, no column failed.</p></section>
+<section><h3>So a question stays open</h3><p>Either conditions that day were much worse than the measurements we have suggest, or something is missing from the model, or both.</p><p>That isn’t evidence for any other cause. We tested only fire and missing columns.</p></section>
+</div></div>
+
+<div class="full"><div class="band"><h2>Run it yourself</h2>
+<div class="bar"><label for="sc">Scenario</label><select id="sc"></select></div><p id="desc" class="small"></p>
+<div id="ex"></div>
+<div class="bar"><button id="play">Play</button><input id="seek" type="range" min="0" max="1000" value="0" aria-label="Time"><select id="spd" aria-label="Speed"><option value=".25">¼ speed</option><option value="1" selected>Real time</option><option value="2">2×</option></select></div>
+<div class="bar"><button data-m="0" aria-pressed="false">Walls</button><button data-m="1" aria-pressed="true">Steel</button><button data-m="2" aria-pressed="false">Steel and floors</button><button data-c="n">From the north</button><button data-c="s">Cut open</button><label for="cut">Slice</label><input id="cut" type="range" min="0" max="100" value="0"></div></div></div>
+
+<div class="band"><h2>Method and sources</h2><ul class="small cols" id="lim" style="margin-top:26px"></ul><p class="cap" id="src" style="margin-top:36px;max-width:90ch"></p></div>
+</main>

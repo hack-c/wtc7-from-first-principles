@@ -1,0 +1,91 @@
+# Could fire have brought down WTC 7?
+
+A computer model of World Trade Center 7 that anyone can run. We gave it the building, the fires that were photographed on September 11, 2001, and the laws of physics. We didn't tell it how the building fell.
+
+The page is in [`docs/`](docs/). `make view` opens it on your computer.
+
+## What happened when we ran it
+
+- With our best guess for everything uncertain, the building stands. So it does in 64 random fires.
+- It falls only when the fire, the fireproofing and the structure are all far worse than our best guess, together.
+- One dial runs from our best guess (0%) to our worst (100%). We ran ten near-identical fires at each step near the edge. The only change was the building's weight, by 0.1% or less.
+
+| Dial | Fell |
+|---|---|
+| 40 to 60% | 0 of 6 |
+| 65% | 2 of 10 |
+| 70% | 2 of 10 |
+| 75% | 7 of 10 |
+| 80% | 8 of 10 |
+| 85% | 9 of 10 |
+| 90% and 100% | 2 of 2 |
+
+- 12 of the 30 collapses start in the east, where the real one did, and the north face follows 5.6 to 8.5 seconds later. In the videos it took about 7.
+- The same method applied to One Meridian Plaza, a Philadelphia tower that burned for about 19 hours in 1991 and stood, gives 0 collapses in 40 fires.
+
+## Run it yourself
+
+You need a C compiler, Python 3.10 or later, and about 2 GB of disk. It runs on Linux and macOS.
+
+    pip install -r requirements.txt
+    make                                  # builds the solver and both buildings, about a minute
+    make check                            # 11 textbook answers and 7 real floor fires, about two minutes
+    cd model
+    python3 run.py middle                 # our best guess
+    python3 run.py dial-70-0 dial-75-1    # two fires near the edge
+    python3 results.py                    # your results next to ours
+
+One WTC 7 fire takes one to three hours on one core. `run.py` uses every core (`CORES=4` limits it), and a stopped run picks up where it left off.
+
+`python3 scenarios.py` lists every fire on the page:
+
+| Name | What it is |
+|---|---|
+| `middle` | our best guess |
+| `dial-40` … `dial-60`, `dial-90`, `dial-100` | one run at that dial setting |
+| `dial-65-0` … `dial-85-9` | ten near-identical runs at 65, 70, 75, 80 and 85% |
+| `random-00` … `random-63` | random fires |
+| `only-fire`, `only-fireproofing`, `fire-and-fireproofing`, `only-structure` | one thing at its worst, the rest at our best guess |
+| `cut-79`, `cut-79-80-81` | no fire, columns removed |
+| `girder-lost-floor-13`, `girder-lost-six-floors` | the girder from the official account taken away |
+| `newfire-70-0` … `newfire-75-9` | new fire patterns; ours are still running |
+| `meridian-00` … `meridian-39` | One Meridian Plaza |
+
+`make joint` runs the detailed study of that girder, about an hour.
+
+## Will you get the same answers?
+
+The inputs, yes: these scripts rebuild our building files byte for byte, and our fires too, apart from rounding in the last digit of `dial-90`.
+
+A single run near the edge, not always. Between 65 and 85% a difference too small to measure decides whether the building stands, and a different processor or compiler rounds differently. Compare how many of the ten fall, not which ones. Away from the edge, single runs should agree. Our own results are in [`expected/results.csv`](expected/results.csv).
+
+## What's here
+
+| Folder | Contents |
+|---|---|
+| `model/` | the building, the fires and the solver (`solver.c`) |
+| `joint/` | the girder at column 79, bolt by bolt |
+| `page/` | the source of the page. `make page` rebuilds it; `pack_run.py` turns a recorded run into the 3D view |
+| `docs/` | the finished page and its data |
+| `expected/` | what each of our runs did |
+
+`docs/story.json` holds the charts' numbers. It was put together from all our runs and is included ready-made.
+
+## Where it is weakest
+
+- **The inputs near the edge are guesses.** Nobody measured the joints, the concrete or how well the fireproofing insulated.
+- **The odds are rough.** Two in ten could really be anything from one in 20 to half. All ten runs at a step use the same fire pattern.
+- **It wasn't blind.** The model was corrected after an earlier version failed the One Meridian test, and against four of the seven floor fires.
+- **It carries 25 to 27% artificial extra mass** to keep the arithmetic stable, which slows its falls a little.
+- **Random fires 00 to 31** let girders leave their shelves slightly too soon (140 mm instead of 159). That makes collapse easier, and none fell.
+- **No structural engineer has reviewed it.** A person and an AI built and checked it together.
+
+It tests only fire and missing columns. Its limits aren't evidence for any other cause.
+
+## Sources
+
+- The building's geometry, member sizes and loads (`model/data/source_structure.json.gz`) are converted from the University of Alaska Fairbanks WTC 7 structural model, and corrected against NIST's documents.
+- Fire positions and times: NIST NCSTAR 1-9, chapter 5.
+- One Meridian Plaza: USFA TR-049; Garlock and Quiel, 2007.
+- Floor fires: the Cardington tests (SCI and BRE reports); NIST Technical Note 2203 and related tests.
+- Behaviour of hot steel and concrete: Eurocodes 2, 3 and 4, fire parts.

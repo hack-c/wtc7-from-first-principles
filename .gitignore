@@ -1,0 +1,9 @@
+__pycache__/
+model/runs/
+model/vt/
+model/data/*.mesh
+model/data/*.npz
+model/solver
+joint/r/
+joint/t/
+joint/joint_solver
