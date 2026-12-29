@@ -2,7 +2,7 @@
 
 A computer model of World Trade Center 7 that anyone can run. We gave it the building, the fires that were photographed on September 11, 2001, and the laws of physics. We didn't tell it how the building fell.
 
-The page is in [`docs/`](docs/). `make view` opens it on your computer.
+**[Read the page](https://hack-c.github.io/wtc7-from-first-principles/)**, or run `make view` to open it from your own copy.
 
 ## What happened when we ran it
 
