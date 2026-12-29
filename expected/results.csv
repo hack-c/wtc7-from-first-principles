@@ -58,6 +58,26 @@ dial-85-6,yes,16:22,middle or west,1.7
 dial-85-7,yes,15:55,middle or west,4.5
 dial-85-8,yes,16:13,east,5.6
 dial-85-9,yes,15:51,middle or west,6.0
+newfire-70-0,yes,17:12,east,6.1
+newfire-70-1,yes,16:11,middle or west,5.5
+newfire-70-2,no,,,
+newfire-70-3,yes,16:26,middle or west,4.5
+newfire-70-4,yes,16:46,middle or west,2.8
+newfire-70-5,no,,,
+newfire-70-6,no,,,
+newfire-70-7,no,,,
+newfire-70-8,yes,16:42,east,3.8
+newfire-70-9,no,,,
+newfire-75-0,yes,16:40,middle or west,3.8
+newfire-75-1,yes,17:21,middle or west,0.4
+newfire-75-2,no,,,
+newfire-75-3,yes,17:08,middle or west,4.3
+newfire-75-4,yes,16:19,middle or west,4.4
+newfire-75-5,no,,,
+newfire-75-6,yes,17:09,middle or west,2.4
+newfire-75-7,yes,16:54,east,5.7
+newfire-75-8,yes,16:37,east,7.2
+newfire-75-9,yes,16:54,middle or west,3.4
 random-00,no,,,
 random-01,no,,,
 random-02,no,,,

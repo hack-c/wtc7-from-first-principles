@@ -41,7 +41,7 @@ def all_scenarios():
         for i in range(10-have): S[f'dial-{p}-{i+have}']=dial(p,load=dial(p)['load']*(1+float(e[i])))
     j=np.random.default_rng(2000).uniform(.05,.4,10)
     for p in(70,75):                                             # ten new fire patterns
-        for i in range(10): S[f'newfire-{p}-{i}']=dial(p,seed=2000+i,jitter=float(j[i]))
+        for i in range(10): S[f'newfire-{p}-{i}']=dial(p,seed=2000+i,jitter=float(j[i]),tEnd=600)
     for i,d in enumerate(random_wide()+random_centred()): S[f'random-{i:02d}']=d
     S['only-fire']=only('T_near','T_far','burn_min');S['only-fireproofing']=only('k_sfrm','sfrm')
     S['fire-and-fireproofing']=only('T_near','T_far','burn_min','k_sfrm','sfrm');S['only-structure']=dict(only('slab','conn','seat','fy','load','flb','hinge'),rate=15)      # heated half as fast as the rest, which changes nothing we measure

@@ -20,7 +20,8 @@ A computer model of World Trade Center 7 that anyone can run. We gave it the bui
 | 85% | 9 of 10 |
 | 90% and 100% | 2 of 2 |
 
-- 12 of the 30 collapses start in the east, where the real one did, and the north face follows 5.6 to 8.5 seconds later. In the videos it took about 7.
+- Those ten fires at each step all burn in the same pattern. Ten new patterns gave similar odds: 5 of 10 fell at 70%, and 8 of 10 at 75%.
+- 16 of the 43 collapses start in the east, where the real one did. In all but one of those, the north face follows 5.6 to 8.5 seconds later. In the videos it took about 7.
 - The same method applied to One Meridian Plaza, a Philadelphia tower that burned for about 19 hours in 1991 and stood, gives 0 collapses in 40 fires.
 
 ## Run it yourself
@@ -48,7 +49,7 @@ One WTC 7 fire takes one to three hours on one core. `run.py` uses every core (`
 | `only-fire`, `only-fireproofing`, `fire-and-fireproofing`, `only-structure` | one thing at its worst, the rest at our best guess |
 | `cut-79`, `cut-79-80-81` | no fire, columns removed |
 | `girder-lost-floor-13`, `girder-lost-six-floors` | the girder from the official account taken away |
-| `newfire-70-0` … `newfire-75-9` | new fire patterns; ours are still running |
+| `newfire-70-0` … `newfire-75-9` | ten new fire patterns at 70 and 75% |
 | `meridian-00` … `meridian-39` | One Meridian Plaza |
 
 `make joint` runs the detailed study of that girder, about an hour.
@@ -74,7 +75,8 @@ A single run near the edge, not always. Between 65 and 85% a difference too smal
 ## Where it is weakest
 
 - **The inputs near the edge are guesses.** Nobody measured the joints, the concrete or how well the fireproofing insulated.
-- **The odds are rough.** Two in ten could really be anything from one in 20 to half. All ten runs at a step use the same fire pattern.
+- **The odds are rough.** Two in ten could really be anything from one in 20 to half. New fire patterns were tried only at 70 and 75%.
+- **It has no diesel fire.** The building stored fuel for generators. [A 2022 study](https://doi.org/10.1007/s10694-022-01225-2) by Orabi, Jiang, Usmani and Torero argues that a fuel fire on Floor 5 could have weakened the trusses under the core. NIST judged that unlikely. We haven't tested it.
 - **It wasn't blind.** The model was corrected after an earlier version failed the One Meridian test, and against four of the seven floor fires.
 - **It carries 25 to 27% artificial extra mass** to keep the arithmetic stable, which slows its falls a little.
 - **Random fires 00 to 31** let girders leave their shelves slightly too soon (140 mm instead of 159). That makes collapse easier, and none fell.
