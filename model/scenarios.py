@@ -48,6 +48,13 @@ def all_scenarios():
     Q=dict({k:v for k,v in MIDDLE.items() if k!='flb'},fire=0,force=1,damage=0,dynmax=16)                                             # no fire: columns cut over two storeys
     S['cut-79']=dict(Q,remove=[('79',12,13,0)]);S['cut-79-80-81']=dict(Q,remove=[('79-81',12,13,0)])
     S['girder-lost-floor-13']=dict(MIDDLE,lose=[(10,300)]);S['girder-lost-six-floors']=dict(MIDDLE,lose=[(q,300) for q in(5,6,7,9,10,11)])
+    for how in('protected','bare','allbare'): S[f'diesel-{how}']=dict(MIDDLE,diesel=how,tEnd=600)           # best-guess day plus a fuel fire on Floor 5
+    for how in('protected','bare'): S[f'diesel-only-{how}']=dict(MIDDLE,diesel=how,floors=[],tEnd=600);S[f'diesel-dial-60-{how}']=dial(60,diesel=how,tEnd=600)
+    for i,e in((1,1.001),(2,.999),(3,1.0005)): S[f'diesel-allbare-{i}']=dict(MIDDLE,diesel='allbare',load=e,tEnd=600)          # the same again, with the weight changed by 0.1% or less
+    S['diesel-only-allbare']=dict(MIDDLE,diesel='allbare',floors=[],tEnd=600);S['diesel-truss-girder-bare']=dict(MIDDLE,diesel='trussgirder',tEnd=600)
+    for i,e in((1,1.001),(2,.999),(3,1.0005)):
+        for h in('bare','protected'): d=S[f'diesel-dial-60-{h}'];S[f'diesel-dial-60-{h}-{i}']=dict(d,load=d['load']*e)
+    S['cut-truss-2']=dict(Q,cut_truss2=1)                        # no fire: both diagonals of the truss under columns 77 and 78 taken away
     return S
 if __name__=='__main__':
     for n,d in all_scenarios().items(): print(n)
