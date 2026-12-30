@@ -91,3 +91,7 @@ It tests only fire and missing columns. Its limits aren't evidence for any other
 - One Meridian Plaza: USFA TR-049; Garlock and Quiel, 2007.
 - Floor fires: the Cardington tests (SCI and BRE reports); NIST Technical Note 2203 and related tests.
 - Behaviour of hot steel and concrete: Eurocodes 2, 3 and 4, fire parts.
+
+## Licence
+
+Our code and page are under the [MIT licence](LICENSE). It doesn't cover the building data in `model/data/`, or anything made from it (`docs/geom.json`), which come from the University of Alaska Fairbanks study.
